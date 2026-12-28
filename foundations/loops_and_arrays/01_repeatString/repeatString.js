@@ -2,13 +2,15 @@
     //repeatString('hey', 3) // returns 'heyheyhey'
 //};
 
-const hey = "hey"
-const times = 3
+const string = "hey"
+const num = 3
 
-function repeatString(hey, times) {
+function repeatString(string, num) {
     let result = "";
-    for (let i = 0; i < times; i++) {
-        result += hey;
+
+    for (let i = 0; i < num; i++) {
+        result += string;
+        if(num < 0) return "error";
     }
     return result;
 }
